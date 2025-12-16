@@ -20,7 +20,7 @@ class DocumentVectorizer:
         self.vector_db_path = config.VECTOR_DB_PATH  # 从配置文件读取向量库路径
         self.vector_db = None
 
-        # 
+        #
         os.environ.setdefault("HF_ENDPOINT", "https://hf-mirror.com")
 
         # 初始化嵌入模型（优先本地路径，避免联网）
