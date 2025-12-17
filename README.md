@@ -18,8 +18,6 @@
 ## 安装步骤
 
 ### 1. 安装依赖管理工具uv
-bash
+```bash```
 powershell -c "irm https://astral.sh/uv/install.ps1 | iex"
-
-### 2. 
 
